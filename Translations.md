@@ -1,4 +1,6 @@
 ## Traditional Chinese - Credit: @Nuyan0891 
+
+#### locale.yml
 ```yml
 message:
   teleport-delay: "<green>傳送中!請稍等 <value>秒!</green>"
@@ -20,7 +22,7 @@ error:
 plugin:
   reloaded: "<gold>SimpleBack plugin reloaded</gold>"
 ```
-
+#### plugin.yml
 ```yml
 name: SimpleBack
 version: '0.0.0'
